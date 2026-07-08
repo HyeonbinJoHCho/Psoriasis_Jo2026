@@ -1,0 +1,17 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.nb.html
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+data/
+results/
+refs/
+figures/
+Main_figs/
+Supp_figs/
+Supp_tables/
+
